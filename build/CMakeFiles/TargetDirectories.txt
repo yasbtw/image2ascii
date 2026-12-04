@@ -1,3 +1,0 @@
-/home/yas/Documents/ctest/build/CMakeFiles/image_loader.dir
-/home/yas/Documents/ctest/build/CMakeFiles/edit_cache.dir
-/home/yas/Documents/ctest/build/CMakeFiles/rebuild_cache.dir
