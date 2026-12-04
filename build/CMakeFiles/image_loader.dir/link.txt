@@ -1,0 +1,1 @@
+/usr/sbin/cc -Wl,--dependency-file=CMakeFiles/image_loader.dir/link.d CMakeFiles/image_loader.dir/main.c.o -o image_loader  -lm
